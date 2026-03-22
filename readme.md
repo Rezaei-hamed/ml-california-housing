@@ -1,5 +1,7 @@
 Californa Housing- Machine Learning 
 
+## Best Model
+Random Forest achieved the lowest RMSE and best performance.
 
 ## Inehåller 
 - Notebook med analys och modell
